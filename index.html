@@ -11,6 +11,7 @@ main,footer{width:min(1120px,calc(100% - 36px));margin:auto}header{padding:clamp
 .eyebrow,.letter{color:var(--lime);font-weight:800;letter-spacing:.08em}h1{font-size:clamp(2.35rem,7vw,5rem);line-height:1.08;margin:.2em 0}header p{max-width:55ch;color:var(--soft)}.jump,.links{display:flex;gap:.65rem 1rem;flex-wrap:wrap}.jump a{min-width:44px;text-align:center;background:var(--panel);border:1px solid var(--line);padding:.25em .6em;border-radius:8px;text-decoration:none}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:28px 0}.card{border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:clamp(18px,3vw,30px);scroll-margin-top:12px}.letter{margin:0}.card h2{font-size:1.46rem;margin:.16em 0 .42em;line-height:1.35}.desc{color:var(--soft)}.price{font-weight:750}.links{font-size:.93rem}footer{border-top:1px solid var(--line);padding:20px 0 36px;color:var(--soft)}@media(max-width:680px){.grid{grid-template-columns:1fr}}
 .ballot{margin:32px 0;padding:16px;border:1px solid var(--line);border-radius:15px;scroll-margin-top:12px}.ballot iframe{width:100%;height:1050px;border:0;display:block}.ballot p{margin:0 0 0 6px}
+.activity-layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(320px,1fr);gap:24px;align-items:start}.activity-layout .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ballot{min-width:0;padding:8px}.ballot iframe{height:1050px}.ballot p{overflow-wrap:anywhere}@media(max-width:950px){.activity-layout .grid{grid-template-columns:1fr}}@media(max-width:760px){.activity-layout{display:block}.activity-layout .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.activity-layout .grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -21,6 +22,7 @@ main,footer{width:min(1120px,calc(100% - 36px));margin:auto}header{padding:clamp
 <nav class="jump" aria-label="跳至活動"><a href="#A">A</a><a href="#B">B</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#F">F</a><a href="#G">G</a></nav>
 <p><a href="#ballot">記名投票</a></p>
 </header>
+<div class="activity-layout">
 <section class="grid" aria-label="投票選項">
 <article class="card" id="A"><p class="letter">A・臺北內湖</p><h2>147 雷射對戰半日體驗</h2><p class="desc">6 人起，含四場雷射槍對戰、水彈靶 PK、裝備與教練。方案涵蓋室內、半室內及戶外戰場，雨天安排待確認。</p><p class="price">半日方案 NT$699／人，官方價卡未另列假日加價</p><div class="links"><a href="https://www.147.com.tw/item/game02">官方活動</a><a href="https://www.147.com.tw/price/01">官方價目</a><a href="https://147.com.tw/traffic/">交通</a></div></article>
 <article class="card" id="B"><p class="letter">B・捷運台北橋站</p><h2>E7PLAY 保齡球＋飛鏢＋撞球</h2><p class="desc">用同一張 3 小時票輪玩三項設施。球道客滿時可先去玩飛鏢或撞球。</p><p class="price">假日下午 3 小時 NT$407／人（票價 370＋10% 清潔費）；平日下午 NT$319。週五 18:00 起、週六全天及週日 18:00 前採假日價。</p><div class="links"><a href="https://www.e7play.com.tw/index.php/facility/relax/relax02/17-e7playshoplist/e7play01shop/24-e7play01fun">設施與照片</a><a href="https://www.e7play.com.tw/index.php/howtoplay/userules/bowlfirsttime/17-e7playshoplist/e7play01shop/23-e7play01price">官方票價</a></div></article>
@@ -34,6 +36,7 @@ main,footer{width:min(1120px,calc(100% - 36px));margin:auto}header{padding:clamp
 <iframe src="https://lab-outing-2027-votes.snugcoil16.chatgpt.site/" title="寒假活動記名投票與即時票數"></iframe>
 <p><a href="https://lab-outing-2027-votes.snugcoil16.chatgpt.site/" target="_blank" rel="noopener">另開投票頁</a>（若先前在獨立投票頁投過票，請從該頁改票）</p>
 </section>
+</div>
 </main>
 
 </body>
