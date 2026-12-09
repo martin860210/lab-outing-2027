@@ -11,25 +11,58 @@ main,footer{width:min(1120px,calc(100% - 36px));margin:auto}header{padding:clamp
 .eyebrow,.letter{color:var(--lime);font-weight:800;letter-spacing:.08em}h1{font-size:clamp(2.35rem,7vw,5rem);line-height:1.08;margin:.2em 0}header p{max-width:55ch;color:var(--soft)}.jump,.links{display:flex;gap:.65rem 1rem;flex-wrap:wrap}.jump a{min-width:44px;text-align:center;background:var(--panel);border:1px solid var(--line);padding:.25em .6em;border-radius:8px;text-decoration:none}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:28px 0}.card{border:1px solid var(--line);border-radius:15px;background:var(--panel);padding:clamp(18px,3vw,30px);scroll-margin-top:12px}.letter{margin:0}.card h2{font-size:1.46rem;margin:.16em 0 .42em;line-height:1.35}.desc{color:var(--soft)}.price{font-weight:750}.links{font-size:.93rem}footer{border-top:1px solid var(--line);padding:20px 0 36px;color:var(--soft)}@media(max-width:680px){.grid{grid-template-columns:1fr}}
 
+.language{display:flex;gap:8px;margin-bottom:20px}.language button{font:inherit;cursor:pointer;min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);padding:4px 14px}.language button[aria-pressed="true"]{background:var(--lime);color:var(--bg);border-color:var(--lime);font-weight:750}
 </style>
 </head>
 <body>
 <main>
 <header>
-<p class="eyebrow">2027 年 1 月・臺北／新北</p>
-<h1>寒假活動</h1>
-<nav class="jump" aria-label="跳至活動"><a href="#A">A</a><a href="#B">B</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#F">F</a><a href="#G">G</a></nav>
+<div class="language" role="group" aria-label="語言 / Language"><button type="button" lang="zh-Hant" data-language="zh-Hant" aria-pressed="true">中文</button><button type="button" lang="en" data-language="en" aria-pressed="false">English</button></div>
+<p class="eyebrow" data-en="January 2027 · Taipei / New Taipei">2027 年 1 月・臺北／新北</p>
+<h1 data-en="Winter outing">寒假活動</h1>
+<nav class="jump" aria-label="跳至活動" data-label-en="Jump to activity"><a href="#A">A</a><a href="#B">B</a><a href="#C">C</a><a href="#D">D</a><a href="#E">E</a><a href="#F">F</a><a href="#G">G</a></nav>
 </header>
-<section class="grid" aria-label="投票選項">
-<article class="card" id="A"><p class="letter">A・臺北內湖</p><h2>147 雷射對戰半日體驗</h2><p class="desc">6 人起，含四場雷射槍對戰、水彈靶 PK、裝備與教練。方案涵蓋室內、半室內及戶外戰場，雨天安排待確認。</p><p class="price">半日方案 NT$699／人，官方價卡未另列假日加價</p><div class="links"><a href="https://www.147.com.tw/item/game02">官方活動</a><a href="https://www.147.com.tw/price/01">官方價目</a><a href="https://147.com.tw/traffic/">交通</a></div></article>
-<article class="card" id="B"><p class="letter">B・捷運台北橋站</p><h2>E7PLAY 保齡球＋飛鏢＋撞球</h2><p class="desc">用同一張 3 小時票輪玩三項設施。球道客滿時可先去玩飛鏢或撞球。</p><p class="price">假日下午 3 小時 NT$407／人（票價 370＋10% 清潔費）；平日下午 NT$319。週五 18:00 起、週六全天及週日 18:00 前採假日價。</p><div class="links"><a href="https://www.e7play.com.tw/index.php/facility/relax/relax02/17-e7playshoplist/e7play01shop/24-e7play01fun">設施與照片</a><a href="https://www.e7play.com.tw/index.php/howtoplay/userules/bowlfirsttime/17-e7playshoplist/e7play01shop/23-e7play01price">官方票價</a></div></article>
-<article class="card" id="C"><p class="letter">C・捷運西湖站</p><h2>西湖團體射箭</h2><p class="desc">教練帶基本動作和分組闖關，約 2 小時。10 人成團，大雨可延期。</p><p class="price">官方公開價 NT$950／人起，未公布獨立假日價，指定日期報價待確認</p><div class="links"><a href="https://havetofun.rezio.shop/zh-TW/product/ZILKI5">關卡、接駁及價格</a></div></article>
-<article class="card" id="D"><p class="letter">D・捷運台北小巨蛋站</p><h2>臺北小巨蛋滑冰</h2><p class="desc">可自由滑冰 2 小時，或選初學者基礎班，含 1 小時教學和 1.5 小時練習。</p><p class="price">假日自由滑 NT$350（冰票 220＋冰鞋 80＋護具 50）；基礎班單堂 NT$660，裝備是否另計待確認。平日分別 NT$330／540。</p><div class="links"><a href="https://www.arena.taipei/cp.aspx?n=CB216F548961DEB4">場館與交通</a><a href="https://www.arena.taipei/cp.aspx?n=D5538A5FE6F95B95">票價與裝備</a><a href="https://www.arena.taipei/News_Content.aspx?n=9C0705B7FD63C3A2&amp;s=F90B3DC3C6CB613B">基礎班</a></div></article>
-<article class="card" id="E"><p class="letter">E・捷運西門站</p><h2>西門七逃派對包場</h2><p class="desc">獨立包場 3 小時，玩 Switch、KTV、桌遊和吹氣足球。可自備餐點，飲料暢飲另購。</p><p class="price">假日 NT$880／人（週五至週日、國定假期及前夕）；平日 NT$660，均含服務費。特殊節日可能另計。</p><div class="links"><a href="https://cheetoparty.com/About/">場地照片與設備</a><a href="https://cheetoparty.com/pricing/">包場價格</a><a href="https://cheetoparty.com/notes/">餐飲規則</a></div></article>
-<article class="card" id="F"><p class="letter">F・台北晴光店</p><h2>塊陶阿｜格子 360＋雷射光陣</h2><p class="desc">一區跑動踩格，一區低身穿越雷射光束。兩項各 45 分鐘，另有 15 分鐘講解，10–15 人分組輪玩。</p><p class="price">官方未另列假日加價。10–15 人拆為每組 5–8 人，單玩 NT$550–600／人，雙玩約 NT$1,100–1,200。若兩項均適用學生價，雙玩 NT$1,000。</p><div class="links"><a href="https://www.kuaitaoa.cc/塊陶格子360/">格子 360</a><a href="https://www.kuaitaoa.cc/塊陶雷射/">雷射光陣</a><a href="https://www.kuaitaoa.cc/discounts/">學生及團體優惠</a></div></article>
-<article class="card" id="G"><p class="letter">G・台北旗艦店</p><h2>閃動格子｜閃閃歡躍</h2><p class="desc">2 小時分組玩 480 格、225 Plus 牆面挑戰和 64 格三區，含飲料茶水。地址是中山區德惠街 23 號地下一樓。</p><p class="price">優惠／一般／熱門時段 NT$17,690／23,390／28,890 每團。15 人均分約 NT$1,179／1,559／1,926。假日依場次級距，未查到統一假日價。</p><div class="links"><a href="https://www.cybercube.com.tw/zh_TW/stores/taipei/gg/teambuildingp03">三區方案與價目</a><a href="https://www.cybercube.com.tw/zh_TW/stores/taipei/225plus">牆面挑戰介紹</a><a href="https://www.cybercube.com.tw/zh_TW/stores/taipei/480">地板挑戰介紹</a></div></article>
+<section class="grid" aria-label="投票選項" data-label-en="Activity options">
+<article class="card" id="A"><p class="letter" data-en="A · Neihu, Taipei">A・臺北內湖</p><h2 data-en="147 Half-Day Laser Tag">147 雷射對戰半日體驗</h2><p class="desc" data-en="Minimum 6 people. Includes four laser tag rounds, a water-blaster target challenge, gear and instructors. The venue uses indoor, covered and outdoor arenas. Rain arrangements are subject to confirmation.">6 人起，含四場雷射槍對戰、水彈靶 PK、裝備與教練。方案涵蓋室內、半室內及戶外戰場，雨天安排待確認。</p><p class="price" data-en="NT$699 per person. The published price card does not list a separate holiday surcharge.">半日方案 NT$699／人，官方價卡未另列假日加價</p><div class="links"><a href="https://www.147.com.tw/item/game02" data-en="Official activity page">官方活動</a><a href="https://www.147.com.tw/price/01" data-en="Official pricing">官方價目</a><a href="https://147.com.tw/traffic/" data-en="Getting there">交通</a></div></article>
+<article class="card" id="B"><p class="letter" data-en="B · MRT Taipei Bridge">B・捷運台北橋站</p><h2 data-en="E7PLAY: Bowling, Darts &amp; Pool">E7PLAY 保齡球＋飛鏢＋撞球</h2><p class="desc" data-en="One three-hour ticket covers all three activities. If all bowling lanes are occupied, you can play darts or pool while you wait.">用同一張 3 小時票輪玩三項設施。球道客滿時可先去玩飛鏢或撞球。</p><p class="price" data-en="Afternoon entry: NT$319 on weekdays or NT$407 at the weekend rate, including the 10% cleaning fee. Weekend rates apply from 6 pm Friday, all day Saturday and before 6 pm Sunday.">假日下午 3 小時 NT$407／人（票價 370＋10% 清潔費）；平日下午 NT$319。週五 18:00 起、週六全天及週日 18:00 前採假日價。</p><div class="links"><a href="https://www.e7play.com.tw/index.php/facility/relax/relax02/17-e7playshoplist/e7play01shop/24-e7play01fun" data-en="Facilities and photos">設施與照片</a><a href="https://www.e7play.com.tw/index.php/howtoplay/userules/bowlfirsttime/17-e7playshoplist/e7play01shop/23-e7play01price" data-en="Official pricing">官方票價</a></div></article>
+<article class="card" id="C"><p class="letter" data-en="C · MRT Xihu">C・捷運西湖站</p><h2 data-en="Xihu Group Archery">西湖團體射箭</h2><p class="desc" data-en="An instructor teaches the basics and leads team challenges for around two hours. Minimum 10 participants. Heavy rain may lead to rescheduling.">教練帶基本動作和分組闖關，約 2 小時。10 人成團，大雨可延期。</p><p class="price" data-en="From NT$950 per person. A separate holiday rate is not published. Confirm the quote for the selected date.">官方公開價 NT$950／人起，未公布獨立假日價，指定日期報價待確認</p><div class="links"><a href="https://havetofun.rezio.shop/zh-TW/product/ZILKI5" data-en="Activities, shuttle and pricing">關卡、接駁及價格</a></div></article>
+<article class="card" id="D"><p class="letter" data-en="D · MRT Taipei Arena">D・捷運台北小巨蛋站</p><h2 data-en="Taipei Arena Ice Skating">臺北小巨蛋滑冰</h2><p class="desc" data-en="Choose a two-hour public skate or a beginner class with one hour of instruction and 1.5 hours of practice.">可自由滑冰 2 小時，或選初學者基礎班，含 1 小時教學和 1.5 小時練習。</p><p class="price" data-en="Public skating with skates and protective gear: NT$330 weekday or NT$350 holiday. Beginner class: NT$540 weekday or NT$660 holiday. Confirm whether single-class gear rental is included.">假日自由滑 NT$350（冰票 220＋冰鞋 80＋護具 50）；基礎班單堂 NT$660，裝備是否另計待確認。平日分別 NT$330／540。</p><div class="links"><a href="https://www.arena.taipei/cp.aspx?n=CB216F548961DEB4" data-en="Venue and directions">場館與交通</a><a href="https://www.arena.taipei/cp.aspx?n=D5538A5FE6F95B95" data-en="Admission and rentals">票價與裝備</a><a href="https://www.arena.taipei/News_Content.aspx?n=9C0705B7FD63C3A2&amp;s=F90B3DC3C6CB613B" data-en="Beginner classes">基礎班</a></div></article>
+<article class="card" id="E"><p class="letter" data-en="E · MRT Ximen">E・捷運西門站</p><h2 data-en="Cheeto Party Room: Private Booking">西門七逃派對包場</h2><p class="desc" data-en="Three-hour private booking with Switch, karaoke, board games and air-powered football. Bring your own food or pay extra for unlimited drinks.">獨立包場 3 小時，玩 Switch、KTV、桌遊和吹氣足球。可自備餐點，飲料暢飲另購。</p><p class="price" data-en="NT$660 per person on weekdays or NT$880 from Friday to Sunday, on public holidays and their eves. Service charge included. Special dates may cost more.">假日 NT$880／人（週五至週日、國定假期及前夕）；平日 NT$660，均含服務費。特殊節日可能另計。</p><div class="links"><a href="https://cheetoparty.com/About/" data-en="Venue photos and facilities">場地照片與設備</a><a href="https://cheetoparty.com/pricing/" data-en="Private booking rates">包場價格</a><a href="https://cheetoparty.com/notes/" data-en="Food and drink policy">餐飲規則</a></div></article>
+<article class="card" id="F"><p class="letter" data-en="F · Qingguang, Taipei">F・台北晴光店</p><h2 data-en="Kuaitaoa: Grid 360 &amp; Laser Maze">塊陶阿｜格子 360＋雷射光陣</h2><p class="desc" data-en="Run across illuminated tiles or duck under laser beams. Each activity includes 45 minutes of play and a 15-minute briefing. Groups of 10–15 take turns in smaller teams.">一區跑動踩格，一區低身穿越雷射光束。兩項各 45 分鐘，另有 15 分鐘講解，10–15 人分組輪玩。</p><p class="price" data-en="No separate holiday surcharge is listed. In teams of 5–8, one activity is NT$550–600 per person, or about NT$1,100–1,200 for both. If both qualify for the student rate, the total is NT$1,000.">官方未另列假日加價。10–15 人拆為每組 5–8 人，單玩 NT$550–600／人，雙玩約 NT$1,100–1,200。若兩項均適用學生價，雙玩 NT$1,000。</p><div class="links"><a href="https://www.kuaitaoa.cc/塊陶格子360/" data-en="Grid 360">格子 360</a><a href="https://www.kuaitaoa.cc/塊陶雷射/" data-en="Laser maze">雷射光陣</a><a href="https://www.kuaitaoa.cc/discounts/" data-en="Student and group discounts">學生及團體優惠</a></div></article>
+<article class="card" id="G"><p class="letter" data-en="G · Taipei Flagship">G・台北旗艦店</p><h2 data-en="CyberCube: Three-Zone Group Package">閃動格子｜閃閃歡躍</h2><p class="desc" data-en="Two hours across the 480-tile floor, 225 Plus wall challenge and 64-tile zone. Drinks and tea are included. Address: B1, No. 23 Dehui Street, Zhongshan District.">2 小時分組玩 480 格、225 Plus 牆面挑戰和 64 格三區，含飲料茶水。地址是中山區德惠街 23 號地下一樓。</p><p class="price" data-en="NT$17,690 off-peak, NT$23,390 standard or NT$28,890 peak per group. With 15 people: about NT$1,179, NT$1,559 or NT$1,926 each. Holiday pricing depends on the session.">優惠／一般／熱門時段 NT$17,690／23,390／28,890 每團。15 人均分約 NT$1,179／1,559／1,926。假日依場次級距，未查到統一假日價。</p><div class="links"><a href="https://www.cybercube.com.tw/zh_TW/stores/taipei/gg/teambuildingp03" data-en="Three-zone package and pricing">三區方案與價目</a><a href="https://www.cybercube.com.tw/zh_TW/stores/taipei/225plus" data-en="Wall challenge">牆面挑戰介紹</a><a href="https://www.cybercube.com.tw/zh_TW/stores/taipei/480" data-en="Floor challenge">地板挑戰介紹</a></div></article>
 </section>
 </main>
 
+<script>
+const translated = [...document.querySelectorAll("[data-en]")].map(element => [element, element.textContent]);
+const labels = [...document.querySelectorAll("[data-label-en]")].map(element => [element, element.getAttribute("aria-label")]);
+const languageButtons = [...document.querySelectorAll("[data-language]")];
+const chineseTitle = document.title;
+
+function renderLanguage(language) {
+  const english = language === "en";
+  document.documentElement.lang = english ? "en" : "zh-Hant";
+  document.title = english ? "Winter outing | Activity options" : chineseTitle;
+  for (const [element, chinese] of translated) element.textContent = english ? element.dataset.en : chinese;
+  for (const [element, chinese] of labels) element.setAttribute("aria-label", english ? element.dataset.labelEn : chinese);
+  for (const button of languageButtons) button.setAttribute("aria-pressed", String(button.dataset.language === language));
+}
+
+function readLanguage() {
+  return new URL(location.href).searchParams.get("lang") === "en" ? "en" : "zh-Hant";
+}
+
+for (const button of languageButtons) {
+  button.addEventListener("click", () => {
+    const url = new URL(location.href);
+    const language = button.dataset.language;
+    if (language === "en") url.searchParams.set("lang", "en");
+    else url.searchParams.delete("lang");
+    history.replaceState(null, "", url);
+    renderLanguage(language);
+  });
+}
+renderLanguage(readLanguage());
+</script>
 </body>
 </html>
